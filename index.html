@@ -1,0 +1,1243 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Андрей Троян — Руководитель направления маркетплейсов / РОП (WB, Ozon, Яндекс Маркет)</title>
+  <meta name="description" content="Портфолио руководителя направления маркетплейсов (РОП): построение отделов с нуля до 15 человек, оборот до 100 млн руб./мес., P&L, юнит-экономика и автоматизация РНП.">
+
+  <!-- Шрифты Inter и JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+
+  <!--
+  ===================================================================
+  ЯНДЕКС.МЕТРИКА (РАСКОММЕНТИРУЙТЕ И ВСТАВЬТЕ ВАШ НОМЕР СЧЕТЧИКА)
+  Позволит видеть реальные клики по кнопкам, глубину скролла и Вебвизор
+  ===================================================================
+  <script type="text/javascript">
+    (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+    m[i].l=1*new Date();
+    for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+    k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+    (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(00000000, "init", { clickmap:true, trackLinks:true, accurateTrackBounce:true, webvisor:true });
+  </script>
+  -->
+
+  <style>
+    /* ======================== ПЕРЕМЕННЫЕ И ТЕМЫ ======================== */
+    :root {
+      --bg-body: #090e17;
+      --bg-surface: #111827;
+      --bg-surface-hover: #172133;
+      --bg-elevated: #1e293b;
+      --border: rgba(148, 163, 184, 0.14);
+      --border-strong: rgba(148, 163, 184, 0.28);
+      --text-primary: #f8fafc;
+      --text-secondary: #94a3b8;
+      --text-muted: #64748b;
+      --accent: #10b981;
+      --accent-soft: rgba(16, 185, 129, 0.12);
+      --accent-hover: #059669;
+      --blue: #3b82f6;
+      --blue-soft: rgba(59, 130, 246, 0.12);
+      --shadow: 0 12px 32px -12px rgba(0, 0, 0, 0.55);
+      --header-bg: rgba(9, 14, 23, 0.82);
+      --radius-lg: 18px;
+      --radius-md: 12px;
+      --radius-sm: 8px;
+      --container: 1180px;
+      --transition: 0.22s cubic-bezier(0.2, 0.8, 0.2, 1);
+    }
+
+    [data-theme="light"] {
+      --bg-body: #f8fafc;
+      --bg-surface: #ffffff;
+      --bg-surface-hover: #f1f5f9;
+      --bg-elevated: #e2e8f0;
+      --border: rgba(15, 23, 42, 0.09);
+      --border-strong: rgba(15, 23, 42, 0.18);
+      --text-primary: #0f172a;
+      --text-secondary: #475569;
+      --text-muted: #64748b;
+      --accent: #059669;
+      --accent-soft: rgba(5, 150, 105, 0.1);
+      --accent-hover: #047857;
+      --blue: #2563eb;
+      --blue-soft: rgba(37, 99, 235, 0.09);
+      --shadow: 0 10px 28px -10px rgba(15, 23, 42, 0.08);
+      --header-bg: rgba(248, 250, 252, 0.86);
+    }
+
+    /* ======================== БАЗОВЫЕ СТИЛИ ======================== */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; font-size: 16px; }
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-body);
+      color: var(--text-primary);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      transition: background-color var(--transition), color var(--transition);
+      overflow-x: hidden;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    img { max-width: 100%; display: block; }
+    button { font-family: inherit; cursor: pointer; border: none; background: none; color: inherit; }
+
+    .mono { font-family: 'JetBrains Mono', monospace; }
+    .container { width: 100%; max-width: var(--container); margin: 0 auto; padding: 0 24px; }
+
+    section { padding: 84px 0; position: relative; }
+    .section-head { margin-bottom: 40px; max-width: 760px; }
+    .section-eyebrow {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;
+      color: var(--accent); margin-bottom: 12px;
+    }
+    .section-title {
+      font-size: clamp(26px, 3.2vw, 38px); font-weight: 800; letter-spacing: -0.025em;
+      line-height: 1.18; margin-bottom: 14px;
+    }
+    .section-desc { font-size: 16px; color: var(--text-secondary); }
+
+    /* ======================== НАВИГАЦИЯ ======================== */
+    .header {
+      position: sticky; top: 0; z-index: 100;
+      background: var(--header-bg); backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+    }
+    .header-inner {
+      display: flex; align-items: center; justify-content: space-between;
+      height: 70px; gap: 20px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 16px; letter-spacing: -0.02em; }
+    .brand-dot {
+      width: 10px; height: 10px; border-radius: 50%; background: var(--accent);
+      box-shadow: 0 0 12px var(--accent);
+    }
+    .nav { display: flex; align-items: center; gap: 24px; }
+    .nav a { font-size: 14px; font-weight: 500; color: var(--text-secondary); transition: color var(--transition); }
+    .nav a:hover { color: var(--text-primary); }
+
+    .header-actions { display: flex; align-items: center; gap: 10px; }
+    .theme-toggle {
+      width: 38px; height: 38px; border-radius: 10px; border: 1px solid var(--border);
+      background: var(--bg-surface); display: grid; place-items: center;
+      color: var(--text-secondary); transition: all var(--transition);
+    }
+    .theme-toggle:hover { border-color: var(--border-strong); color: var(--text-primary); }
+
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 12px 20px; border-radius: 10px; font-size: 14px; font-weight: 600;
+      transition: all var(--transition); white-space: nowrap;
+    }
+    .btn-primary { background: var(--accent); color: #ffffff; }
+    .btn-primary:hover { background: var(--accent-hover); transform: translateY(-1px); }
+    .btn-secondary {
+      background: var(--bg-surface); color: var(--text-primary);
+      border: 1px solid var(--border-strong);
+    }
+    .btn-secondary:hover { background: var(--bg-surface-hover); transform: translateY(-1px); }
+    .btn-sm { padding: 9px 14px; font-size: 13px; }
+
+    .mobile-menu-btn { display: none; width: 38px; height: 38px; border-radius: 10px; border: 1px solid var(--border); align-items: center; justify-content: center; }
+
+    /* ======================== HERO (ПЕРВЫЙ ЭКРАН) ======================== */
+    .hero { padding: 56px 0 72px; }
+    .hero-grid {
+      display: grid; grid-template-columns: 1.35fr 0.65fr; gap: 48px; align-items: center;
+    }
+    .status-badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 6px 14px; border-radius: 999px;
+      background: var(--accent-soft); border: 1px solid rgba(16, 185, 129, 0.28);
+      color: var(--accent); font-size: 13px; font-weight: 600; margin-bottom: 20px;
+    }
+    .status-pulse {
+      width: 8px; height: 8px; border-radius: 50%; background: var(--accent);
+      animation: pulse 2s infinite;
+    }
+    @keyframes pulse {
+      0% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.6); }
+      70% { box-shadow: 0 0 0 8px rgba(16, 185, 129, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0); }
+    }
+
+    .hero-title {
+      font-size: clamp(32px, 4.2vw, 48px); font-weight: 800; line-height: 1.12;
+      letter-spacing: -0.03em; margin-bottom: 18px;
+    }
+    .hero-title span { color: var(--accent); }
+    .hero-subtitle {
+      font-size: 18px; color: var(--text-secondary); max-width: 640px; margin-bottom: 28px;
+    }
+    .hero-cta { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 36px; }
+
+    /* Фото-карточка */
+    .hero-photo-card {
+      background: var(--bg-surface); border: 1px solid var(--border);
+      border-radius: var(--radius-lg); padding: 14px; box-shadow: var(--shadow);
+    }
+    .photo-frame {
+      aspect-ratio: 4 / 5; border-radius: 12px; overflow: hidden;
+      background: linear-gradient(145deg, var(--bg-elevated), var(--bg-body));
+      position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center;
+      text-align: center; padding: 20px; border: 1px dashed var(--border-strong);
+    }
+    .photo-frame.has-image { border: none; padding: 0; }
+    .photo-frame img { width: 100%; height: 100%; object-fit: cover; object-position: top center; }
+    .photo-placeholder-initials {
+      width: 76px; height: 76px; border-radius: 50%; background: var(--accent-soft);
+      color: var(--accent); display: grid; place-items: center; font-size: 26px; font-weight: 800;
+      margin-bottom: 12px;
+    }
+    .photo-caption {
+      margin-top: 12px; display: flex; justify-content: space-between; align-items: center;
+      font-size: 13px; color: var(--text-secondary); padding: 0 4px;
+    }
+    .photo-caption strong { color: var(--text-primary); }
+
+    /* KPI-полоса на первом экране */
+    .kpi-grid {
+      display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 36px;
+    }
+    .kpi-card {
+      background: var(--bg-surface); border: 1px solid var(--border);
+      border-radius: var(--radius-md); padding: 20px; transition: border-color var(--transition);
+    }
+    .kpi-card:hover { border-color: var(--border-strong); }
+    .kpi-value { font-size: clamp(22px, 2.4vw, 30px); font-weight: 800; color: var(--text-primary); line-height: 1.2; margin-bottom: 6px; }
+    .kpi-value span { color: var(--accent); }
+    .kpi-label { font-size: 13px; color: var(--text-secondary); line-height: 1.4; }
+
+    /* ======================== ОБО МНЕ И ПРИНЦИПЫ ======================== */
+    .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; align-items: start; }
+    .about-card {
+      background: var(--bg-surface); border: 1px solid var(--border);
+      border-radius: var(--radius-lg); padding: 28px;
+    }
+    .about-card p { color: var(--text-secondary); margin-bottom: 16px; }
+    .about-card p:last-child { margin-bottom: 0; }
+    .about-card strong { color: var(--text-primary); }
+
+    .principles-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .principle-item {
+      background: var(--bg-surface); border: 1px solid var(--border);
+      border-radius: var(--radius-md); padding: 20px;
+    }
+    .principle-num { font-size: 12px; font-weight: 700; color: var(--accent); margin-bottom: 8px; }
+    .principle-title { font-size: 15px; font-weight: 700; margin-bottom: 6px; }
+    .principle-text { font-size: 13.5px; color: var(--text-secondary); line-height: 1.5; }
+
+    /* ======================== КОМПЕТЕНЦИИ ======================== */
+    .skills-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+    .skill-card {
+      background: var(--bg-surface); border: 1px solid var(--border);
+      border-radius: var(--radius-md); padding: 24px; display: flex; flex-direction: column; gap: 12px;
+    }
+    .skill-card h3 { font-size: 16px; font-weight: 700; }
+    .skill-list { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+    .skill-list li {
+      font-size: 13.5px; color: var(--text-secondary); padding-left: 16px; position: relative;
+    }
+    .skill-list li::before {
+      content: ""; position: absolute; left: 0; top: 9px;
+      width: 6px; height: 6px; border-radius: 50%; background: var(--accent);
+    }
+
+    /* ======================== КЕЙСЫ ======================== */
+    .filter-bar { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 28px; }
+    .filter-btn {
+      padding: 8px 16px; border-radius: 999px; font-size: 13.5px; font-weight: 600;
+      background: var(--bg-surface); border: 1px solid var(--border); color: var(--text-secondary);
+      transition: all var(--transition);
+    }
+    .filter-btn:hover { border-color: var(--border-strong); color: var(--text-primary); }
+    .filter-btn.active { background: var(--accent); border-color: var(--accent); color: #ffffff; }
+
+    .cases-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; }
+    .case-card {
+      background: var(--bg-surface); border: 1px solid var(--border);
+      border-radius: var(--radius-lg); padding: 26px;
+      display: flex; flex-direction: column; gap: 16px;
+      transition: transform var(--transition), border-color var(--transition);
+    }
+    .case-card:hover { transform: translateY(-2px); border-color: var(--border-strong); }
+    .case-card.hidden { display: none; }
+
+    .case-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; flex-wrap: wrap; }
+    .case-niche {
+      font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em;
+      color: var(--blue); background: var(--blue-soft); padding: 4px 10px; border-radius: 6px;
+    }
+    .case-metric {
+      font-size: 14px; font-weight: 700; color: var(--accent);
+      background: var(--accent-soft); padding: 5px 12px; border-radius: 8px;
+    }
+    .case-title { font-size: 19px; font-weight: 700; line-height: 1.3; }
+    .case-rows { display: flex; flex-direction: column; gap: 10px; font-size: 14px; color: var(--text-secondary); }
+    .case-row strong { color: var(--text-primary); }
+    .case-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; padding-top: 8px; border-top: 1px solid var(--border); }
+    .tag {
+      font-size: 12px; color: var(--text-muted); background: var(--bg-body);
+      border: 1px solid var(--border); padding: 3px 9px; border-radius: 6px;
+    }
+
+    /* ======================== ИНСТРУМЕНТЫ И АРТЕФАКТЫ ======================== */
+    .tools-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-bottom: 36px; }
+    .tool-box {
+      background: var(--bg-surface); border: 1px solid var(--border);
+      border-radius: var(--radius-md); padding: 22px;
+    }
+    .tool-box h3 { font-size: 16px; font-weight: 700; margin-bottom: 8px; }
+    .tool-box p { font-size: 13.5px; color: var(--text-secondary); margin-bottom: 14px; }
+    .tool-pills { display: flex; flex-wrap: wrap; gap: 7px; }
+    .tool-pill {
+      font-size: 12.5px; font-weight: 500; padding: 5px 10px; border-radius: 7px;
+      background: var(--bg-body); border: 1px solid var(--border); color: var(--text-primary);
+    }
+
+    /* Интерактивная витрина артефактов */
+    .artifacts-panel {
+      background: var(--bg-surface); border: 1px solid var(--border);
+      border-radius: var(--radius-lg); padding: 28px;
+    }
+    .tabs-nav { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; border-bottom: 1px solid var(--border); padding-bottom: 16px; }
+    .tab-btn {
+      padding: 9px 16px; border-radius: 8px; font-size: 13.5px; font-weight: 600;
+      color: var(--text-secondary); transition: all var(--transition);
+    }
+    .tab-btn:hover { background: var(--bg-surface-hover); color: var(--text-primary); }
+    .tab-btn.active { background: var(--blue-soft); color: var(--blue); }
+
+    .tab-pane { display: none; grid-template-columns: 1fr 1.15fr; gap: 28px; align-items: center; }
+    .tab-pane.active { display: grid; }
+    .artifact-info h4 { font-size: 20px; font-weight: 700; margin-bottom: 10px; }
+    .artifact-info p { font-size: 14.5px; color: var(--text-secondary); margin-bottom: 14px; }
+    .artifact-bullets { list-style: none; display: flex; flex-direction: column; gap: 8px; margin-bottom: 20px; }
+    .artifact-bullets li { font-size: 13.5px; color: var(--text-secondary); padding-left: 18px; position: relative; }
+    .artifact-bullets li::before { content: "→"; position: absolute; left: 0; color: var(--accent); font-weight: 700; }
+
+    .artifact-preview {
+      border-radius: 12px; overflow: hidden; border: 1px solid var(--border-strong);
+      background: var(--bg-body); position: relative; cursor: zoom-in;
+      min-height: 260px; display: flex; flex-direction: column; justify-content: center;
+    }
+    .artifact-preview img { width: 100%; height: auto; display: block; }
+    .artifact-placeholder {
+      padding: 32px 24px; text-align: center; color: var(--text-secondary); font-size: 13.5px;
+    }
+    .artifact-placeholder code {
+      display: inline-block; margin-top: 8px; padding: 4px 10px; border-radius: 6px;
+      background: var(--bg-surface); color: var(--accent); font-size: 12px;
+    }
+    .zoom-hint {
+      position: absolute; right: 12px; bottom: 12px;
+      background: rgba(9, 14, 23, 0.8); color: #fff; font-size: 12px;
+      padding: 5px 10px; border-radius: 6px; pointer-events: none;
+    }
+
+    /* Превью Telegram-бота */
+    .tg-mock {
+      padding: 20px; font-size: 13px; line-height: 1.55; color: var(--text-primary);
+      background: #0e1621; color: #e2e8f0; border-radius: 12px;
+    }
+    .tg-mock-head { display: flex; justify-content: space-between; font-size: 12px; color: #64748b; margin-bottom: 10px; border-bottom: 1px solid rgba(255,255,255,0.08); padding-bottom: 8px; }
+    .tg-mock-title { color: #38bdf8; font-weight: 700; }
+
+    /* ======================== РАБОЧИЙ ПРОЦЕСС ======================== */
+    .process-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+    .process-step {
+      background: var(--bg-surface); border: 1px solid var(--border);
+      border-radius: var(--radius-md); padding: 24px; position: relative;
+    }
+    .step-badge {
+      width: 34px; height: 34px; border-radius: 9px; background: var(--accent-soft);
+      color: var(--accent); display: grid; place-items: center; font-weight: 800; font-size: 14px;
+      margin-bottom: 14px;
+    }
+    .process-step h3 { font-size: 16px; font-weight: 700; margin-bottom: 8px; }
+    .process-step p { font-size: 13.5px; color: var(--text-secondary); }
+
+    /* ======================== РЕЗЮМЕ (ТАЙМЛАЙН) ======================== */
+    .timeline { display: flex; flex-direction: column; gap: 16px; margin-bottom: 28px; }
+    .timeline-item {
+      background: var(--bg-surface); border: 1px solid var(--border);
+      border-radius: var(--radius-md); padding: 22px 26px;
+      display: grid; grid-template-columns: 180px 1fr; gap: 24px; align-items: start;
+    }
+    .timeline-date { font-size: 13px; font-weight: 700; color: var(--accent); }
+    .timeline-role { font-size: 17px; font-weight: 700; margin-bottom: 4px; }
+    .timeline-org { font-size: 13.5px; color: var(--text-muted); margin-bottom: 8px; }
+    .timeline-desc { font-size: 14px; color: var(--text-secondary); }
+
+    .resume-footer-bar {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px;
+      background: var(--bg-surface); border: 1px solid var(--border);
+      border-radius: var(--radius-md); padding: 20px 24px;
+    }
+
+    /* ======================== КОНТАКТЫ ======================== */
+    .contact-box {
+      background: linear-gradient(135deg, var(--bg-surface), var(--bg-elevated));
+      border: 1px solid var(--border-strong); border-radius: 22px;
+      padding: 44px; text-align: center;
+    }
+    .contact-box h2 { font-size: clamp(24px, 3vw, 34px); font-weight: 800; margin-bottom: 12px; }
+    .contact-box p { color: var(--text-secondary); max-width: 620px; margin: 0 auto 28px; font-size: 16px; }
+    .contact-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-bottom: 20px; }
+    .contact-meta { font-size: 13.5px; color: var(--text-muted); }
+
+    .footer {
+      padding: 28px 0; border-top: 1px solid var(--border);
+      text-align: center; font-size: 13px; color: var(--text-muted);
+    }
+
+    /* ======================== ЛАЙТБОКС И ТОСТ ======================== */
+    .lightbox {
+      position: fixed; inset: 0; z-index: 999; background: rgba(0, 0, 0, 0.88);
+      display: none; align-items: center; justify-content: center; padding: 24px;
+    }
+    .lightbox.open { display: flex; }
+    .lightbox img { max-width: 92vw; max-height: 88vh; border-radius: 10px; box-shadow: 0 20px 60px rgba(0,0,0,0.6); }
+    .lightbox-close {
+      position: absolute; top: 20px; right: 24px; font-size: 30px; color: #fff;
+      width: 44px; height: 44px; border-radius: 50%; background: rgba(255,255,255,0.12);
+      display: grid; place-items: center;
+    }
+
+    .toast {
+      position: fixed; bottom: 24px; left: 50%; transform: translateX(-50%) translateY(80px);
+      background: var(--accent); color: #fff; padding: 10px 20px; border-radius: 10px;
+      font-size: 14px; font-weight: 600; z-index: 999; opacity: 0;
+      transition: all 0.3s ease; pointer-events: none;
+    }
+    .toast.show { transform: translateX(-50%) translateY(0); opacity: 1; }
+
+    /* Анимация появления */
+    .reveal { opacity: 0; transform: translateY(18px); transition: opacity 0.5s ease, transform 0.5s ease; }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+
+    /* ======================== АДАПТИВНОСТЬ ======================== */
+    @media (max-width: 1024px) {
+      .hero-grid { grid-template-columns: 1fr; gap: 32px; }
+      .hero-photo-card { max-width: 340px; }
+      .kpi-grid, .skills-grid, .process-grid { grid-template-columns: repeat(2, 1fr); }
+      .tools-grid { grid-template-columns: 1fr; }
+      .tab-pane.active { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 768px) {
+      section { padding: 56px 0; }
+      .nav {
+        display: none; position: absolute; top: 70px; left: 0; right: 0;
+        background: var(--bg-surface); border-bottom: 1px solid var(--border);
+        flex-direction: column; padding: 20px 24px; gap: 16px; align-items: flex-start;
+      }
+      .nav.open { display: flex; }
+      .mobile-menu-btn { display: inline-flex; }
+      .header-cta-desktop { display: none; }
+      .about-grid, .cases-grid, .principles-grid { grid-template-columns: 1fr; }
+      .kpi-grid, .skills-grid, .process-grid { grid-template-columns: 1fr; }
+      .timeline-item { grid-template-columns: 1fr; gap: 8px; }
+      .contact-box { padding: 28px 20px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ======================== ШАПКА ======================== -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <span class="brand-dot"></span>
+        <span>Андрей Троян</span>
+      </a>
+
+      <nav class="nav" id="mainNav" aria-label="Основная навигация">
+        <a href="#about">Подход</a>
+        <a href="#cases">Кейсы</a>
+        <a href="#tools">Автоматизация и РНП</a>
+        <a href="#process">Как управляю</a>
+        <a href="#resume">Опыт</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="theme-toggle" id="themeToggle" title="Переключить тему (Темная / Светлая)" aria-label="Переключить тему">
+          <span id="themeIcon">☀️</span>
+        </button>
+        <a href="https://t.me/top_mp_rop" target="_blank" rel="noopener" class="btn btn-primary btn-sm header-cta-desktop" data-goal="click_tg_header">
+          Написать в Telegram
+        </a>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Открыть меню">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ======================== 1. ПЕРВЫЙ ЭКРАН ======================== -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <div class="status-badge">
+              <span class="status-pulse"></span>
+              Открыт к предложениям: Full-time в штат одного бренда (Удалённо / СПб)
+            </div>
+
+            <h1 class="hero-title">
+              Руководитель направления маркетплейсов / <span>РОП</span>
+            </h1>
+
+            <p class="hero-subtitle">
+              Выстраиваю системные продажи на <strong>Wildberries, Ozon и Яндекс Маркете</strong>: собираю отделы с нуля, перевожу работу на прозрачный P&L и ежедневный автоматизированный РНП.
+            </p>
+
+            <div class="hero-cta">
+              <a href="https://t.me/top_mp_rop" target="_blank" rel="noopener" class="btn btn-primary" data-goal="click_tg_hero">
+                Обсудить вакансию в Telegram
+              </a>
+              <a href="[ВСТАВИТЬ ССЫЛКУ НА PDF РЕЗЮМЕ]" target="_blank" rel="noopener" class="btn btn-secondary" data-goal="click_resume_hero">
+                Скачать резюме (PDF)
+              </a>
+              <a href="#cases" class="btn btn-secondary">
+                Смотреть кейсы ↓
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-photo-card">
+            <!-- ИНСТРУКЦИЯ: Чтобы вставить свое фото, замените div.photo-frame на:
+                 <div class="photo-frame has-image"><img src="photo.jpg" alt="Андрей Троян — РОП маркетплейсов"></div> -->
+            <div class="photo-frame" id="photoFrame">
+              <div class="photo-placeholder-initials">АТ</div>
+              <div style="font-size: 13px; color: var(--text-secondary);">
+                Деловое фото<br>
+                <span class="mono" style="font-size: 11px; color: var(--accent);">[ВСТАВИТЬ ССЫЛКУ НА ФОТО]</span>
+              </div>
+            </div>
+            <div class="photo-caption">
+              <strong>Андрей Троян</strong>
+              <span>Санкт-Петербург · Удалённо</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Ключевые цифры масштаба -->
+        <div class="kpi-grid">
+          <div class="kpi-card">
+            <div class="kpi-value mono">до <span>100 млн ₽</span></div>
+            <div class="kpi-label">Пиковый ежемесячный оборот пула кабинетов под моим управлением</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-value mono"><span>7 и 15</span> чел.</div>
+            <div class="kpi-label">Дважды собирал отделы маркетплейсов с нуля (регламенты, KPI, найм)</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-value mono"><span>×6</span> за 6 нед.</div>
+            <div class="kpi-label">Масштабирование выручки (2 → 12 млн ₽) и вывод неликвида в ТОП-2</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-value mono"><span>9+</span> лет</div>
+            <div class="kpi-label">В коммерции, продажах и ВЭД (из них более 5 лет — на WB, Ozon, ЯМ)</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== 2. ОБО МНЕ И ПРИНЦИПЫ ======================== -->
+    <section id="about" class="reveal">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-eyebrow">01 / Обо мне</div>
+          <h2 class="section-title">Управляю продажами через цифры, а не через «ощущения»</h2>
+          <p class="section-desc">Объединяю коммерческий менеджмент, финансовый учет и собственную автоматизацию отчетности.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card">
+            <p>
+              Мой путь в коммерции начался с развития продуктовой линейки и прямых переговоров с фабриками в Китае в производственной компании <strong>«ДиМедиа»</strong> (рост продаж на +145% и вывод компании в ТОП-3 РФ). Этот бэкграунд научил меня видеть бизнес целиком: от себестоимости и цепочек поставок до итоговой прибыли.
+            </p>
+            <p>
+              Более 5 лет я специализируюсь на <strong>Wildberries, Ozon и Яндекс Маркете</strong>. Прошел путь от запуска новых продавцов с нуля до создания полноценного департамента из 15 сотрудников (менеджеры, бизнес- и фин-аналитики, контент, категорийщики) с выходом на 50 млн ₽/мес. по всем каналам.
+            </p>
+            <p>
+              Сейчас я полностью сфокусирован на <strong>долгосрочной работе full-time в штате одного сильного бренда</strong>, где смогу выстроить прозрачную систему управления и кратно вырастить прибыль направления.
+            </p>
+          </div>
+
+          <div class="principles-grid">
+            <div class="principle-item">
+              <div class="principle-num mono">01</div>
+              <div class="principle-title">Прибыль важнее «пустого» оборота</div>
+              <div class="principle-text">Каждое решение по рекламе, акциям и поставкам проверяется через юнит-экономику, P&L и целевой ДРР.</div>
+            </div>
+            <div class="principle-item">
+              <div class="principle-num mono">02</div>
+              <div class="principle-title">Ежедневная прозрачность</div>
+              <div class="principle-text">Собственник и команда каждое утро видят прямую связку «реклама → заказы → продажи → прибыль» без ручных сводок.</div>
+            </div>
+            <div class="principle-item">
+              <div class="principle-num mono">03</div>
+              <div class="principle-title">Синхронизация отделов</div>
+              <div class="principle-text">Убираю разрыв между продажами, производством, закупками и финансами — исключаю дефицит и перетарку складов.</div>
+            </div>
+            <div class="principle-item">
+              <div class="principle-num mono">04</div>
+              <div class="principle-title">Система вместо ручного тушения</div>
+              <div class="principle-text">Фиксирую процессы в регламентах и KPI команды, чтобы отдел стабильно держал результат без микроменеджмента.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== 3. КЛЮЧЕВЫЕ КОМПЕТЕНЦИИ ======================== -->
+    <section id="skills" class="reveal">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-eyebrow">02 / Компетенции</div>
+          <h2 class="section-title">За какие зоны отвечаю в бизнесе</h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card">
+            <h3>Финансы и планирование</h3>
+            <ul class="skill-list">
+              <li>P&L (ОПУ) и юнит-экономика по SKU</li>
+              <li>Годовые, месячные и недельные планы продаж</li>
+              <li>План-факт по выручке, прибыли и рекламе</li>
+              <li>Контроль ACOS, ДРР и рентабельности промо</li>
+              <li>ABC- и XYZ-анализ товарной матрицы</li>
+            </ul>
+          </div>
+
+          <div class="skill-card">
+            <h3>Управление командой</h3>
+            <ul class="skill-list">
+              <li>Построение отделов с нуля (7–15 человек)</li>
+              <li>Найм, аудит и адаптация менеджеров</li>
+              <li>Разработка регламентов и оргструктуры</li>
+              <li>Система KPI и мотивации на результат</li>
+              <li>Утренние планерки и разбор гипотез</li>
+            </ul>
+          </div>
+
+          <div class="skill-card">
+            <h3>Продажи и маркетинг МП</h3>
+            <ul class="skill-list">
+              <li>Wildberries, Ozon, Яндекс Маркет, Lamoda</li>
+              <li>Матрицы от 50 до 1000+ SKU</li>
+              <li>Управление внутренней рекламой и воронкой</li>
+              <li>Запуск новинок и вывод неликвида в ТОП</li>
+              <li>Защита бренда и устранение подделок</li>
+            </ul>
+          </div>
+
+          <div class="skill-card">
+            <h3>Товар, логистика и ВЭД</h3>
+            <ul class="skill-list">
+              <li>Управление остатками и оборачиваемостью</li>
+              <li>Схемы FBO, FBS и DBS</li>
+              <li>Высвобождение замороженной оборотки</li>
+              <li>Синхронизация продаж с производством</li>
+              <li>Прямые переговоры с фабриками в Китае</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== 4. КЕЙСЫ И РЕЗУЛЬТАТЫ ======================== -->
+    <section id="cases" class="reveal">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-eyebrow">03 / Кейсы и результаты</div>
+          <h2 class="section-title">Подтвержденные результаты в цифрах</h2>
+          <p class="section-desc">
+            В соответствии с NDA названия клиентских брендов и проценты маржинальности скрыты (указаны товарные направления). Единственное открытое название — производственная компания «ДиМедиа».
+          </p>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Фильтр кейсов">
+          <button class="filter-btn active" data-filter="all">Все кейсы (7)</button>
+          <button class="filter-btn" data-filter="scale">Масштабирование</button>
+          <button class="filter-btn" data-filter="team">Отдел с нуля / Реинжиниринг</button>
+          <button class="filter-btn" data-filter="stock">Сток и сезонность</button>
+          <button class="filter-btn" data-filter="ved">ВЭД и производство</button>
+        </div>
+
+        <div class="cases-grid">
+          <!-- Кейс 1: Мультикатегорийный ритейл (обезличенно) -->
+          <article class="case-card" data-cats="scale team">
+            <div class="case-top">
+              <span class="case-niche">Мультикатегорийный ритейл</span>
+              <span class="case-metric mono">0 → 50 млн ₽/мес.</span>
+            </div>
+            <h3 class="case-title">Построение департамента из 15 человек с нуля и запуск 5 кабинетов</h3>
+            <div class="case-rows">
+              <div class="case-row"><strong>Задача:</strong> запустить направление маркетплейсов с чистого листа в крупном интернет-магазине и остановить продажи контрафакта бренда.</div>
+              <div class="case-row"><strong>Решения:</strong> сформировал структуру и регламенты, нанял 15 сотрудников (5 менеджеров, 2 аналитика, контент, категорийщики), запустил 5 кабинетов (WB, Ozon, Lamoda и др.), поставил ТЗ на дашборды Power BI и полностью зачистил площадки от подделок.</div>
+              <div class="case-row"><strong>Результат:</strong> выход на точку безубыточности за 6 месяцев, еще через 3 месяца — <strong>50 млн ₽/мес.</strong> по всем каналам (пик на WB — 25 млн ₽/мес.). Отдел работает по созданным регламентам до сих пор.</div>
+            </div>
+            <div class="case-tags">
+              <span class="tag">WB / Ozon / Lamoda</span>
+              <span class="tag">Команда 15 чел.</span>
+              <span class="tag">Power BI</span>
+              <span class="tag">Защита бренда</span>
+            </div>
+          </article>
+
+          <!-- Кейс 2: Спорттовары -->
+          <article class="case-card" data-cats="scale stock">
+            <div class="case-top">
+              <span class="case-niche">Спорттовары</span>
+              <span class="case-metric mono">2 → 12 млн ₽ (×6)</span>
+            </div>
+            <h3 class="case-title">Шестикратный рост за 6 недель и вывод неликвида в ТОП-2</h3>
+            <div class="case-rows">
+              <div class="case-row"><strong>Задача:</strong> выручка застряла на 2 млн ₽/мес., отделы продаж, производства и финансов работали вразнобой, а на складе завис неликвид на 1 млн ₽.</div>
+              <div class="case-row"><strong>Решения:</strong> ввел регулярные летучки (коммерческий директор, начальник производства, РОП), внедрил потоварный план продаж и системный разбор воронки карточек.</div>
+              <div class="case-row"><strong>Результат:</strong> рост выручки с <strong>2 до 12 млн ₽/мес. за 6 недель</strong>; зависший неликвид выведен в <strong>ТОП-2 компании</strong> с продажами более 1 млн ₽/мес.</div>
+            </div>
+            <div class="case-tags">
+              <span class="tag">Wildberries</span>
+              <span class="tag">Синхронизация с производством</span>
+              <span class="tag">План-факт по SKU</span>
+            </div>
+          </article>
+
+          <!-- Кейс 3: Ювелирные изделия -->
+          <article class="case-card" data-cats="scale team">
+            <div class="case-top">
+              <span class="case-niche">Ювелирные изделия (золото)</span>
+              <span class="case-metric mono">36 → 42 млн ₽ (+6 млн)</span>
+            </div>
+            <h3 class="case-title">Пересборка команды из 15 человек и автоматизация РНП</h3>
+            <div class="case-rows">
+              <div class="case-row"><strong>Задача:</strong> 15 сотрудников (менеджеры, аналитики, контент) работали хаотично, без прозрачной связки между расходами на рекламу и прибылью.</div>
+              <div class="case-row"><strong>Решения:</strong> провел оценку эффективности и перестроил работу отдела, автоматизировал ежедневный РНП на скриптах (прямая связка «реклама → заказы → продажи → прибыль», в т.ч. по Ozon) и внедрил утренние разборы.</div>
+              <div class="case-row"><strong>Результат:</strong> рост оборота с <strong>36 до 42 млн ₽ за 1,5 месяца</strong>, переход к системным продажам и быстрому масштабированию удачных гипотез.</div>
+            </div>
+            <div class="case-tags">
+              <span class="tag">Ozon / WB</span>
+              <span class="tag">Команда 15 чел.</span>
+              <span class="tag">Скрипты РНП</span>
+            </div>
+          </article>
+
+          <!-- Кейс 4: Одежда -->
+          <article class="case-card" data-cats="scale stock">
+            <div class="case-top">
+              <span class="case-niche">Одежда (футболки с принтами)</span>
+              <span class="case-metric mono">15 → 30 млн ₽ (×2)</span>
+            </div>
+            <h3 class="case-title">Удвоение сезонных продаж с минимальным спадом в несезон</h3>
+            <div class="case-rows">
+              <div class="case-row"><strong>Задача:</strong> кратно масштабировать продажи в высокий сезон и защитить проект от резкого обвала выручки после его окончания.</div>
+              <div class="case-row"><strong>Решения:</strong> перестроил управление рекламным трафиком, товарной матрицей и потоварным планированием под управляемую экономику.</div>
+              <div class="case-row"><strong>Результат:</strong> удвоение продаж с <strong>15 до 30 млн ₽/мес.</strong>, удержание падения в несезон <strong>менее 20%</strong> и выход на стабильный рекламный бюджет 1 млн ₽/мес.</div>
+            </div>
+            <div class="case-tags">
+              <span class="tag">Fashion / WB</span>
+              <span class="tag">Рекламный бюджет 1 млн ₽</span>
+              <span class="tag">Сезонность</span>
+            </div>
+          </article>
+
+          <!-- Кейс 5: Аксессуары и подарки (11 -> 26) -->
+          <article class="case-card" data-cats="stock scale">
+            <div class="case-top">
+              <span class="case-niche">Аксессуары и подарки</span>
+              <span class="case-metric mono">11 → 26 млн ₽</span>
+            </div>
+            <h3 class="case-title">Разгон сезонных продаж и высвобождение оборотки из перетарки</h3>
+            <div class="case-rows">
+              <div class="case-row"><strong>Задача:</strong> высокий риск войти в низкий сезон с перезатаренными складами и замороженными оборотными средствами.</div>
+              <div class="case-row"><strong>Решения:</strong> выстроил плотный контроль остатков, перераспределил рекламную нагрузку и ускорил оборачиваемость ключевых категорий.</div>
+              <div class="case-row"><strong>Результат:</strong> разгон выручки с <strong>11 до 26 млн ₽</strong>, освобождение складов от перетарки и вход в несезон с минимальными остатками.</div>
+            </div>
+            <div class="case-tags">
+              <span class="tag">WB / Ozon</span>
+              <span class="tag">Разгрузка стока</span>
+              <span class="tag">Оборачиваемость</span>
+            </div>
+          </article>
+
+          <!-- Кейс 6: Подарки (6 -> 17, ДРР ~8,5%) -->
+          <article class="case-card" data-cats="stock scale">
+            <div class="case-top">
+              <span class="case-niche">Подарки</span>
+              <span class="case-metric mono">6 → 17 млн ₽ · ДРР ~8,5%</span>
+            </div>
+            <h3 class="case-title">Полная распродажа сезонного стока при жестком удержании ДРР</h3>
+            <div class="case-rows">
+              <div class="case-row"><strong>Задача:</strong> реализовать весь сезонный остаток без слива рекламного бюджета и потери плановой рентабельности (NDA%).</div>
+              <div class="case-row"><strong>Решения:</strong> ежедневный контроль ставок, рекламных кампаний и остатков по каждому SKU через аналитику и план-факт.</div>
+              <div class="case-row"><strong>Результат:</strong> рост выручки почти в 3 раза (<strong>6 → 17 млн ₽</strong>), 100% распродажа сезонных остатков при удержании <strong>ДРР ~8,5%</strong>.</div>
+            </div>
+            <div class="case-tags">
+              <span class="tag">ДРР ~8,5%</span>
+              <span class="tag">Юнит-экономика</span>
+              <span class="tag">Контроль стока</span>
+            </div>
+          </article>
+
+          <!-- Кейс 7: ДиМедиа (открытое название) -->
+          <article class="case-card" data-cats="ved scale">
+            <div class="case-top">
+              <span class="case-niche">ДиМедиа · Производство и ВЭД</span>
+              <span class="case-metric mono">+145% · ТОП-3 РФ</span>
+            </div>
+            <h3 class="case-title">Прямые поставки из Китая и рост повторных продаж в 10 раз</h3>
+            <div class="case-rows">
+              <div class="case-row"><strong>Задача:</strong> расширить продуктовую линейку, снизить зависимость от посредников и нарастить долю рынка компании.</div>
+              <div class="case-row"><strong>Решения:</strong> провел прямые переговоры с фабриками в Китае (командировки в Шанхай, Амстердам, Казахстан), согласовал цены, образцы, ТЗ и выстроил контроль маржинальности сделок.</div>
+              <div class="case-row"><strong>Результат:</strong> рост продаж на <strong>+145%</strong>, увеличение повторных обращений клиентов в <strong>10 раз</strong> и участие в выводе компании в <strong>ТОП-3 российских производителей</strong> в сегменте.</div>
+            </div>
+            <div class="case-tags">
+              <span class="tag">Фабрики в Китае</span>
+              <span class="tag">Переговоры и закупки</span>
+              <span class="tag">Продакт-менеджмент</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== 5. ИНСТРУМЕНТЫ И АРТЕФАКТЫ ======================== -->
+    <section id="tools" class="reveal">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-eyebrow">04 / Инструменты и автоматизация</div>
+          <h2 class="section-title">Система управления без ручного хаоса</h2>
+          <p class="section-desc">
+            Сам проектирую и внедряю автоматический сбор данных, чтобы менеджеры занимались ростом продаж, а не переписыванием цифр из кабинетов в таблицы.
+          </p>
+        </div>
+
+        <div class="tools-grid">
+          <div class="tool-box">
+            <h3>Автоматизация и AI</h3>
+            <p>Сокращаю ручную рутину отдела и ускоряю проверку гипотез через скрипты и нейросети.</p>
+            <div class="tool-pills">
+              <span class="tool-pill">Google Apps Script</span>
+              <span class="tool-pill">Python</span>
+              <span class="tool-pill">Telegram-боты</span>
+              <span class="tool-pill">Excel Power Query</span>
+              <span class="tool-pill">ChatGPT / Gemini</span>
+            </div>
+          </div>
+
+          <div class="tool-box">
+            <h3>Аналитика и реклама МП</h3>
+            <p>Оцифровка воронки, мониторинг конкурентов, управление ставками и поисковыми кластерами.</p>
+            <div class="tool-pills">
+              <span class="tool-pill">MPStats</span>
+              <span class="tool-pill">Wildbox</span>
+              <span class="tool-pill">Evirma</span>
+              <span class="tool-pill">Маяк</span>
+              <span class="tool-pill">MKeeper</span>
+              <span class="tool-pill">Нейромаркет</span>
+            </div>
+          </div>
+
+          <div class="tool-box">
+            <h3>Финансовый контур</h3>
+            <p>Полная видимость экономики бизнеса и контроль окупаемости каждого рубля в рекламе.</p>
+            <div class="tool-pills">
+              <span class="tool-pill">Ежедневный РНП</span>
+              <span class="tool-pill">P&L / ОПУ</span>
+              <span class="tool-pill">Юнит-экономика</span>
+              <span class="tool-pill">План-факт</span>
+              <span class="tool-pill">ABC / XYZ</span>
+              <span class="tool-pill">Power BI (ТЗ и работа)</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Интерактивная витрина артефактов -->
+        <div class="artifacts-panel">
+          <div class="tabs-nav" role="tablist">
+            <button class="tab-btn active" data-tab="tab-rnp">Ежедневный РНП</button>
+            <button class="tab-btn" data-tab="tab-pnl">План-факт и Юнит-экономика</button>
+            <button class="tab-btn" data-tab="tab-bot">Telegram-бот отчетности</button>
+            <button class="tab-btn" data-tab="tab-mpstats">Аналитика MPStats / Wildbox</button>
+          </div>
+
+          <!-- Вкладка 1: РНП -->
+          <div class="tab-pane active" id="tab-rnp">
+            <div class="artifact-info">
+              <h4>Автоматический ежедневный РНП («Рука на пульсе»)</h4>
+              <p>Данные по заказам, продажам, рекламным расходам и остаткам подтягиваются в Google Таблицу автоматически по расписанию — без ручного копирования менеджерами.</p>
+              <ul class="artifact-bullets">
+                <li>Прозрачная связка «реклама → заказы → выкупы → расчетная прибыль» по каждому SKU</li>
+                <li>Мгновенная подсветка отклонений по ДРР и просадок конверсии</li>
+                <li>Экономит до 1,5–2 часов работы каждого менеджера ежедневно</li>
+              </ul>
+              <a href="[ВСТАВИТЬ ССЫЛКУ НА ДЕМО-ТАБЛИЦУ РНП]" target="_blank" rel="noopener" class="btn btn-secondary btn-sm" data-goal="click_demo_rnp">
+                Открыть демо-таблицу Google Sheets ↗
+              </a>
+            </div>
+            <div class="artifact-preview" data-lightbox="[ВСТАВИТЬ ССЫЛКУ НА СКРИНШОТ РНП]">
+              <!-- ИНСТРУКЦИЯ: Замените div.artifact-placeholder на <img src="rnp.png" alt="Скриншот таблицы РНП"> -->
+              <div class="artifact-placeholder">
+                <strong>Обезличенный скриншот таблицы РНП</strong><br>
+                Нажмите на изображение, чтобы открыть на весь экран.<br>
+                <code class="mono">[ВСТАВИТЬ ССЫЛКУ НА СКРИНШОТ РНП]</code>
+              </div>
+              <span class="zoom-hint">🔍 Увеличить</span>
+            </div>
+          </div>
+
+          <!-- Вкладка 2: План-факт -->
+          <div class="tab-pane" id="tab-pnl">
+            <div class="artifact-info">
+              <h4>План-факт, ОПУ и потоварное планирование</h4>
+              <p>Декомпозиция годовых целей компании на месячные и недельные планы по категориям, площадкам и отдельным артикулам с контролем рентабельности промо.</p>
+              <ul class="artifact-bullets">
+                <li>Расчет ценовых коридоров и допустимого ДРР на уровне каждого SKU</li>
+                <li>Контроль оборачиваемости и прогноз обнуления остатков (Out-of-Stock)</li>
+                <li>Собственник видит прогноз выполнения плана месяца в любой день</li>
+              </ul>
+              <a href="[ВСТАВИТЬ ССЫЛКУ НА ДЕМО-ТАБЛИЦУ PNL]" target="_blank" rel="noopener" class="btn btn-secondary btn-sm" data-goal="click_demo_pnl">
+                Открыть обезличенный шаблон ↗
+              </a>
+            </div>
+            <div class="artifact-preview" data-lightbox="[ВСТАВИТЬ ССЫЛКУ НА СКРИНШОТ PNL]">
+              <div class="artifact-placeholder">
+                <strong>Обезличенный скриншот План-факта / P&L</strong><br>
+                (без раскрытия брендов и % маржи — NDA)<br>
+                <code class="mono">[ВСТАВИТЬ ССЫЛКУ НА СКРИНШОТ PNL]</code>
+              </div>
+              <span class="zoom-hint">🔍 Увеличить</span>
+            </div>
+          </div>
+
+          <!-- Вкладка 3: Telegram-бот -->
+          <div class="tab-pane" id="tab-bot">
+            <div class="artifact-info">
+              <h4>Telegram-бот для утреннего контроля показателей</h4>
+              <p>Автоматическая утренняя сводка для руководителя и собственника: ключевые цифры за вчерашний день приходят в Telegram до начала утренней планерки.</p>
+              <ul class="artifact-bullets">
+                <li>Сводка по заказам, продажам, расходам на рекламу и ДРР по площадкам</li>
+                <li>Сигналы о резких отклонениях и товары, требующие внимания сегодня</li>
+                <li>Реализовано на Python / Google Apps Script + API площадок</li>
+              </ul>
+            </div>
+            <div class="tg-mock mono">
+              <div class="tg-mock-head">
+                <span class="tg-mock-title">@mp_analytics_bot</span>
+                <span>08:30</span>
+              </div>
+              <div>
+                📊 <strong>Сводка за вчера (WB + Ozon)</strong><br><br>
+                • Заказы: <strong>1 428 500 ₽</strong> (+12% к плану)<br>
+                • Расход на рекламу: <strong>118 400 ₽</strong><br>
+                • Средний ДРР: <strong>8,3%</strong> (норма до 10%)<br>
+                • Расчетная прибыль: <strong>в плановом коридоре (NDA%)</strong><br><br>
+                ⚠️ <strong>Требует внимания на планерке:</strong><br>
+                1. SKU #4821 — остаток на 6 дней (нужна отгрузка FBO)<br>
+                2. SKU #1904 — рост ДРР до 16,4%, проверить ставки
+              </div>
+            </div>
+          </div>
+
+          <!-- Вкладка 4: MPStats / Wildbox -->
+          <div class="tab-pane" id="tab-mpstats">
+            <div class="artifact-info">
+              <h4>Аналитика конкурентов и динамика роста кабинетов</h4>
+              <p>Использую MPStats, Wildbox, Evirma и Маяк для поиска точек роста, аудита SEO-кластеров и контроля доли рынка относительно лидеров категории.</p>
+              <ul class="artifact-bullets">
+                <li>Разбор воронки карточек: показы → CTR → корзина → заказ → выкуп</li>
+                <li>Выявление перегретых рекламных запросов и точек снижения ДРР</li>
+                <li>Оценка емкости ниш перед запуском новинок</li>
+              </ul>
+            </div>
+            <div class="artifact-preview" data-lightbox="[ВСТАВИТЬ ССЫЛКУ НА СКРИНШОТ MPSTATS]">
+              <div class="artifact-placeholder">
+                <strong>Обезличенный график роста из MPStats / Wildbox</strong><br>
+                Динамика выручки и позиций карточек<br>
+                <code class="mono">[ВСТАВИТЬ ССЫЛКУ НА СКРИНШОТ MPSTATS]</code>
+              </div>
+              <span class="zoom-hint">🔍 Увеличить</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== 6. РАБОЧИЙ ПРОЦЕСС ======================== -->
+    <section id="process" class="reveal">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-eyebrow">05 / Мой рабочий процесс</div>
+          <h2 class="section-title">Как я выстраиваю работу отдела с первого месяца</h2>
+        </div>
+
+        <div class="process-grid">
+          <div class="process-step">
+            <div class="step-badge mono">01</div>
+            <h3>Аудит экономики и потерь</h3>
+            <p>За первые 7–10 дней проверяю юнит-экономику по SKU, рекламные сливы, зависшие остатки и компетенции текущей команды.</p>
+          </div>
+          <div class="process-step">
+            <div class="step-badge mono">02</div>
+            <h3>Оцифровка и план-факт</h3>
+            <p>Внедряю автоматический ежедневный РНП, потоварный план продаж и прозрачную связку между рекламой, остатками и прибылью.</p>
+          </div>
+          <div class="process-step">
+            <div class="step-badge mono">03</div>
+            <h3>Ритм и синхронизация</h3>
+            <p>Запускаю короткие утренние разборы гипотез с командой и регулярные летучки со смежными блоками (закупки, производство, финансы).</p>
+          </div>
+          <div class="process-step">
+            <div class="step-badge mono">04</div>
+            <h3>Масштабирование</h3>
+            <p>Тиражирую рабочие связки на весь ассортимент, отсекаю убыточные гипотезы в тот же день и закрепляю стандарты в регламентах.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== 7. КРАТКОЕ РЕЗЮМЕ ======================== -->
+    <section id="resume" class="reveal">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-eyebrow">06 / Резюме и опыт</div>
+          <h2 class="section-title">Хронология профессионального опыта</h2>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-date mono">Июн 2026 — сейчас</div>
+            <div>
+              <div class="timeline-role">Проектный руководитель / Коммерческий аналитик маркетплейсов</div>
+              <div class="timeline-org">Частная практика / Проектный e-commerce (WB, Ozon)</div>
+              <div class="timeline-desc">Аудит юнит-экономики, рекламных кампаний и товарных остатков для селлеров с оборотом 10–40 млн ₽/мес. Автоматизация ежедневного РНП и план-факт отчетности. Фокус на переход в штат одного бренда full-time.</div>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-date mono">Май 2022 — Июн 2026</div>
+            <div>
+              <div class="timeline-role">Руководитель направления маркетплейсов (WB, Ozon, Яндекс Маркет)</div>
+              <div class="timeline-org">E-commerce управление пулом брендов (оборот до 100 млн ₽/мес., 50–1000+ SKU)</div>
+              <div class="timeline-desc">Создание и руководство командой (7 человек; в ювелирном проекте — перестройка отдела из 15 человек). Финансовое планирование (P&L, ОПУ, план-факт), автоматизация РНП на скриптах, кратный рост выручки в 5+ категориях.</div>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-date mono">Май 2021 — Май 2022</div>
+            <div>
+              <div class="timeline-role">Руководитель департамента по работе с маркетплейсами</div>
+              <div class="timeline-org">Крупный мультикатегорийный интернет-магазин (WB, Ozon, Lamoda, ЯМ)</div>
+              <div class="timeline-desc">Построение департамента из 15 человек с нуля, написание регламентов, запуск 5 кабинетов, ТЗ на дашборды Power BI, устранение контрафакта. Выход на безубыточность за 6 мес. и на 50 млн ₽/мес. по всем каналам.</div>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-date mono">Сен 2020 — Апр 2021</div>
+            <div>
+              <div class="timeline-role">Менеджер-аналитик по маркетплейсам</div>
+              <div class="timeline-org">Запуск нового продавца с нуля (WB, Ozon, Яндекс Маркет)</div>
+              <div class="timeline-desc">Полный цикл запуска с нуля: SEO, контент, логистика, реклама, планирование продаж и вывод ряда карточек в ТОП категории.</div>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-date mono">Янв 2017 — Дек 2019</div>
+            <div>
+              <div class="timeline-role">Руководитель отдела развития / Продакт-менеджер</div>
+              <div class="timeline-org">ДиМедиа (производство и оптовая торговля)</div>
+              <div class="timeline-desc">Развитие ассортимента, прямые переговоры с фабриками в Китае (Шанхай, Амстердам, Казахстан), контроль маржинальности. Рост продаж на +145%, повторных обращений в 10 раз, выход в ТОП-3 производителей РФ.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="resume-footer-bar">
+          <div>
+            <strong>Образование:</strong> Высшее (2009) — Менеджмент организаций, экономика и управление на предприятии (экономист-менеджер).
+          </div>
+          <a href="[ВСТАВИТЬ ССЫЛКУ НА PDF РЕЗЮМЕ]" target="_blank" rel="noopener" class="btn btn-primary btn-sm" data-goal="click_resume_bottom">
+            Скачать полную версию резюме (PDF)
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== 8. КОНТАКТЫ ======================== -->
+    <section id="contacts" class="reveal">
+      <div class="container">
+        <div class="contact-box">
+          <h2>Готов обсудить задачи вашего направления</h2>
+          <p>
+            Ищу долгосрочную роль <strong>Руководителя направления маркетплейсов / РОПа</strong> в штате одного бренда (удалённо или гибрид в Санкт-Петербурге). На коротком созвоне покажу реальные обезличенные таблицы РНП и разберу ваши текущие точки роста.
+          </p>
+
+          <div class="contact-actions">
+            <a href="https://t.me/top_mp_rop" target="_blank" rel="noopener" class="btn btn-primary" data-goal="click_tg_footer">
+              Написать в Telegram (@top_mp_rop)
+            </a>
+            <a href="[ВСТАВИТЬ ССЫЛКУ НА MAX]" target="_blank" rel="noopener" class="btn btn-secondary" data-goal="click_max_footer">
+              Написать в MAX
+            </a>
+            <a href="tel:+79224777151" class="btn btn-secondary" data-goal="click_phone_footer">
+              +7 (922) 477-71-51
+            </a>
+            <button type="button" class="btn btn-secondary" id="copyPhoneBtn">
+              Скопировать номер
+            </button>
+          </div>
+
+          <div class="contact-meta">
+            Санкт-Петербург · Формат: Удалённо / Гибрид · Готов к редким командировкам · Оперативный выход
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      © <span id="year"></span> Андрей Троян — Портфолио руководителя направления маркетплейсов (WB, Ozon, Яндекс Маркет)
+    </div>
+  </footer>
+
+  <!-- Лайтбокс для увеличения скриншотов -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Просмотр изображения">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Закрыть">×</button>
+    <img src="" alt="Увеличенный скриншот артефакта" id="lightboxImg">
+  </div>
+
+  <!-- Уведомление о копировании -->
+  <div class="toast" id="toast">Номер скопирован в буфер обмена</div>
+
+  <script>
+    // 1. Актуальный год в футере
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // 2. Переключатель темы (Dark по умолчанию, Light в 1 клик)
+    const htmlEl = document.documentElement;
+    const themeToggle = document.getElementById('themeToggle');
+    const themeIcon = document.getElementById('themeIcon');
+
+    const savedTheme = localStorage.getItem('site-theme');
+    if (savedTheme) {
+      htmlEl.setAttribute('data-theme', savedTheme);
+      themeIcon.textContent = savedTheme === 'dark' ? '☀️' : '🌙';
+    }
+
+    themeToggle.addEventListener('click', () => {
+      const next = htmlEl.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      htmlEl.setAttribute('data-theme', next);
+      localStorage.setItem('site-theme', next);
+      themeIcon.textContent = next === 'dark' ? '☀️' : '🌙';
+    });
+
+    // 3. Мобильное меню
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mainNav = document.getElementById('mainNav');
+    mobileMenuBtn.addEventListener('click', () => {
+      mainNav.classList.toggle('open');
+    });
+    mainNav.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => mainNav.classList.remove('open'));
+    });
+
+    // 4. Фильтр кейсов
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const caseCards = document.querySelectorAll('.case-card');
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const filter = btn.dataset.filter;
+        caseCards.forEach(card => {
+          const cats = card.dataset.cats.split(' ');
+          if (filter === 'all' || cats.includes(filter)) {
+            card.classList.remove('hidden');
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+      });
+    });
+
+    // 5. Вкладки артефактов (РНП, P&L, Бот, MPStats)
+    const tabBtns = document.querySelectorAll('.tab-btn');
+    const tabPanes = document.querySelectorAll('.tab-pane');
+    tabBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        tabBtns.forEach(b => b.classList.remove('active'));
+        tabPanes.forEach(p => p.classList.remove('active'));
+        btn.classList.add('active');
+        document.getElementById(btn.dataset.tab).classList.add('active');
+      });
+    });
+
+    // 6. Лайтбокс для скриншотов
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightboxImg');
+    const lightboxClose = document.getElementById('lightboxClose');
+
+    document.querySelectorAll('.artifact-preview').forEach(box => {
+      box.addEventListener('click', () => {
+        const img = box.querySelector('img');
+        const src = img ? img.src : box.dataset.lightbox;
+        if (!src || src.includes('[ВСТАВИТЬ')) return;
+        lightboxImg.src = src;
+        lightbox.classList.add('open');
+      });
+    });
+
+    lightboxClose.addEventListener('click', () => lightbox.classList.remove('open'));
+    lightbox.addEventListener('click', e => {
+      if (e.target === lightbox) lightbox.classList.remove('open');
+    });
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape') lightbox.classList.remove('open');
+    });
+
+    // 7. Копирование номера телефона
+    const copyPhoneBtn = document.getElementById('copyPhoneBtn');
+    const toast = document.getElementById('toast');
+    copyPhoneBtn.addEventListener('click', () => {
+      navigator.clipboard.writeText('+79224777151').then(() => {
+        toast.classList.add('show');
+        setTimeout(() => toast.classList.remove('show'), 2400);
+      });
+    });
+
+    // 8. Плавное появление секций при скролле
+    const reveals = document.querySelectorAll('.reveal');
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.08 });
+    reveals.forEach(el => observer.observe(el));
+
+    // 9. Отправка целей в Яндекс.Метрику (когда подключите счетчик)
+    // Замените 00000000 на реальный номер счетчика Яндекс.Метрики
+    const METRIKA_ID = 00000000;
+    document.querySelectorAll('[data-goal]').forEach(el => {
+      el.addEventListener('click', () => {
+        if (typeof ym === 'function' && METRIKA_ID !== 0) {
+          ym(METRIKA_ID, 'reachGoal', el.dataset.goal);
+        }
+      });
+    });
+  </script>
+</body>
+</html>
