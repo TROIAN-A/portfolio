@@ -1,7 +1,13 @@
 <!DOCTYPE html>
-<html lang="ru" data-theme="dark">
+<html lang="ru" data-theme="light">
 <head>
   <meta charset="UTF-8">
+  <script>
+    try {
+      const preference = localStorage.getItem('site-theme');
+      if (preference === 'dark' || preference === 'light') document.documentElement.dataset.theme = preference;
+    } catch {}
+  </script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Андрей Троян — Руководитель направления маркетплейсов / РОП (WB, Ozon, Яндекс Маркет)</title>
   <meta name="description" content="Портфолио руководителя направления маркетплейсов (РОП): построение отделов с нуля до 15 человек, оборот до 100 млн руб./мес., P&L, юнит-экономика и автоматизация РНП.">
@@ -447,6 +453,14 @@
       .timeline-item { grid-template-columns: 1fr; gap: 8px; }
       .contact-box { padding: 28px 20px; }
     }
+      .featured,.example {align-self:center;background:var(--bg-card,var(--bg-secondary));border:1px solid var(--border);border-inline-start:4px solid var(--accent);border-radius:12px;padding:clamp(20px,3vw,36px)}
+    .featured h2 {font-size:clamp(23px,2.6vw,34px);line-height:1.14}
+    .featured p,.example p {margin:12px 0;color:var(--text-secondary)}
+    .featured a,.hero-cta a[href="#cases"] {color:var(--accent);text-decoration:underline;text-underline-offset:4px}
+    .hero-cta a[href="#cases"] {border:0;background:transparent}
+    .reveal {opacity:1;transform:none}
+    @media(max-width:680px){.kpi-grid {grid-template-columns:repeat(2,minmax(0,1fr))}.hero-cta{margin-bottom:0}.hero-grid{gap:16px}.kpi-card{padding:14px}.kpi-value{font-size:19px}.case-title{overflow-wrap:break-word}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
   </style>
 </head>
 <body>
@@ -488,15 +502,15 @@
           <div>
             <div class="status-badge">
               <span class="status-pulse"></span>
-              Открыт к предложениям: Full-time в штат одного бренда (Удалённо / СПб)
+              Полная занятость в штате · Удалённо или гибрид в СПб
             </div>
 
             <h1 class="hero-title">
-              Руководитель направления маркетплейсов / <span>РОП</span>
+              Руководитель направления <span>маркетплейсов</span>
             </h1>
 
             <p class="hero-subtitle">
-              Выстраиваю системные продажи на <strong>Wildberries, Ozon и Яндекс Маркете</strong>: собираю отделы с нуля, перевожу работу на прозрачный P&L и ежедневный автоматизированный РНП.
+              Управляю продажами на <strong>Wildberries, Ozon и Яндекс Маркете</strong>. Собрал с нуля два отдела. Пиковый оборот кабинетов под моим управлением — до 100 млн ₽ в месяц.
             </p>
 
             <div class="hero-cta">
@@ -530,6 +544,12 @@
         </div>
 
         <!-- Ключевые цифры масштаба -->
+        <aside class="featured">
+            <p class="section-eyebrow">Запуск направления</p>
+            <h2>Собрал отдел из 15 человек и запустил 5 кабинетов</h2>
+            <p>За шесть месяцев вышли на безубыточность. К девятому месяцу оборот по всем каналам достиг 50 млн ₽ в месяц.</p>
+            <a href="#cases">Подробнее о проекте ↓</a>
+          </aside>
         <div class="kpi-grid">
           <div class="kpi-card">
             <div class="kpi-value mono">до <span>100 млн ₽</span></div>
@@ -552,114 +572,10 @@
     </section>
 
     <!-- ======================== 2. ОБО МНЕ И ПРИНЦИПЫ ======================== -->
-    <section id="about" class="reveal">
-      <div class="container">
-        <div class="section-head">
-          <div class="section-eyebrow">01 / Обо мне</div>
-          <h2 class="section-title">Управляю продажами через цифры, а не через «ощущения»</h2>
-          <p class="section-desc">Объединяю коммерческий менеджмент, финансовый учет и собственную автоматизацию отчетности.</p>
-        </div>
-
-        <div class="about-grid">
-          <div class="about-card">
-            <p>
-              Мой путь в коммерции начался с развития продуктовой линейки и прямых переговоров с фабриками в Китае в производственной компании <strong>«ДиМедиа»</strong> (рост продаж на +145% и вывод компании в ТОП-3 РФ). Этот бэкграунд научил меня видеть бизнес целиком: от себестоимости и цепочек поставок до итоговой прибыли.
-            </p>
-            <p>
-              Более 5 лет я специализируюсь на <strong>Wildberries, Ozon и Яндекс Маркете</strong>. Прошел путь от запуска новых продавцов с нуля до создания полноценного департамента из 15 сотрудников (менеджеры, бизнес- и фин-аналитики, контент, категорийщики) с выходом на 50 млн ₽/мес. по всем каналам.
-            </p>
-            <p>
-              Сейчас я полностью сфокусирован на <strong>долгосрочной работе full-time в штате одного сильного бренда</strong>, где смогу выстроить прозрачную систему управления и кратно вырастить прибыль направления.
-            </p>
-          </div>
-
-          <div class="principles-grid">
-            <div class="principle-item">
-              <div class="principle-num mono">01</div>
-              <div class="principle-title">Прибыль важнее «пустого» оборота</div>
-              <div class="principle-text">Каждое решение по рекламе, акциям и поставкам проверяется через юнит-экономику, P&L и целевой ДРР.</div>
-            </div>
-            <div class="principle-item">
-              <div class="principle-num mono">02</div>
-              <div class="principle-title">Ежедневная прозрачность</div>
-              <div class="principle-text">Собственник и команда каждое утро видят прямую связку «реклама → заказы → продажи → прибыль» без ручных сводок.</div>
-            </div>
-            <div class="principle-item">
-              <div class="principle-num mono">03</div>
-              <div class="principle-title">Синхронизация отделов</div>
-              <div class="principle-text">Убираю разрыв между продажами, производством, закупками и финансами — исключаю дефицит и перетарку складов.</div>
-            </div>
-            <div class="principle-item">
-              <div class="principle-num mono">04</div>
-              <div class="principle-title">Система вместо ручного тушения</div>
-              <div class="principle-text">Фиксирую процессы в регламентах и KPI команды, чтобы отдел стабильно держал результат без микроменеджмента.</div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ======================== 3. КЛЮЧЕВЫЕ КОМПЕТЕНЦИИ ======================== -->
-    <section id="skills" class="reveal">
-      <div class="container">
-        <div class="section-head">
-          <div class="section-eyebrow">02 / Компетенции</div>
-          <h2 class="section-title">За какие зоны отвечаю в бизнесе</h2>
-        </div>
-
-        <div class="skills-grid">
-          <div class="skill-card">
-            <h3>Финансы и планирование</h3>
-            <ul class="skill-list">
-              <li>P&L (ОПУ) и юнит-экономика по SKU</li>
-              <li>Годовые, месячные и недельные планы продаж</li>
-              <li>План-факт по выручке, прибыли и рекламе</li>
-              <li>Контроль ACOS, ДРР и рентабельности промо</li>
-              <li>ABC- и XYZ-анализ товарной матрицы</li>
-            </ul>
-          </div>
-
-          <div class="skill-card">
-            <h3>Управление командой</h3>
-            <ul class="skill-list">
-              <li>Построение отделов с нуля (7–15 человек)</li>
-              <li>Найм, аудит и адаптация менеджеров</li>
-              <li>Разработка регламентов и оргструктуры</li>
-              <li>Система KPI и мотивации на результат</li>
-              <li>Утренние планерки и разбор гипотез</li>
-            </ul>
-          </div>
-
-          <div class="skill-card">
-            <h3>Продажи и маркетинг МП</h3>
-            <ul class="skill-list">
-              <li>Wildberries, Ozon, Яндекс Маркет, Lamoda</li>
-              <li>Матрицы от 50 до 1000+ SKU</li>
-              <li>Управление внутренней рекламой и воронкой</li>
-              <li>Запуск новинок и вывод неликвида в ТОП</li>
-              <li>Защита бренда и устранение подделок</li>
-            </ul>
-          </div>
-
-          <div class="skill-card">
-            <h3>Товар, логистика и ВЭД</h3>
-            <ul class="skill-list">
-              <li>Управление остатками и оборачиваемостью</li>
-              <li>Схемы FBO, FBS и DBS</li>
-              <li>Высвобождение замороженной оборотки</li>
-              <li>Синхронизация продаж с производством</li>
-              <li>Прямые переговоры с фабриками в Китае</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ======================== 4. КЕЙСЫ И РЕЗУЛЬТАТЫ ======================== -->
     <section id="cases" class="reveal">
       <div class="container">
         <div class="section-head">
-          <div class="section-eyebrow">03 / Кейсы и результаты</div>
+          <div class="section-eyebrow">Кейсы и результаты</div>
           <h2 class="section-title">Подтвержденные результаты в цифрах</h2>
           <p class="section-desc">
             В соответствии с NDA названия клиентских брендов и проценты маржинальности скрыты (указаны товарные направления). Единственное открытое название — производственная компания «ДиМедиа».
@@ -812,11 +728,117 @@
       </div>
     </section>
 
+    <section id="about" class="reveal">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-eyebrow">Обо мне</div>
+          <h2 class="section-title">Управляю продажами через цифры, а не через «ощущения»</h2>
+          <p class="section-desc">Объединяю коммерческий менеджмент, финансовый учет и собственную автоматизацию отчетности.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card">
+            <p>
+              Мой путь в коммерции начался с развития продуктовой линейки и прямых переговоров с фабриками в Китае в производственной компании <strong>«ДиМедиа»</strong> (рост продаж на +145% и вывод компании в ТОП-3 РФ). Этот бэкграунд научил меня видеть бизнес целиком: от себестоимости и цепочек поставок до итоговой прибыли.
+            </p>
+            <p>
+              Более 5 лет я специализируюсь на <strong>Wildberries, Ozon и Яндекс Маркете</strong>. Прошел путь от запуска новых продавцов с нуля до создания полноценного департамента из 15 сотрудников (менеджеры, бизнес- и фин-аналитики, контент, категорийщики) с выходом на 50 млн ₽/мес. по всем каналам.
+            </p>
+            <p>
+              Сейчас я полностью сфокусирован на <strong>долгосрочной работе full-time в штате одного сильного бренда</strong>, где смогу выстроить прозрачную систему управления и кратно вырастить прибыль направления.
+            </p>
+          </div>
+
+          <div class="principles-grid">
+            <div class="principle-item">
+              <div class="principle-num mono">01</div>
+              <div class="principle-title">Прибыль важнее «пустого» оборота</div>
+              <div class="principle-text">Каждое решение по рекламе, акциям и поставкам проверяется через юнит-экономику, P&L и целевой ДРР.</div>
+            </div>
+            <div class="principle-item">
+              <div class="principle-num mono">02</div>
+              <div class="principle-title">Ежедневная прозрачность</div>
+              <div class="principle-text">Собственник и команда каждое утро видят прямую связку «реклама → заказы → продажи → прибыль» без ручных сводок.</div>
+            </div>
+            <div class="principle-item">
+              <div class="principle-num mono">03</div>
+              <div class="principle-title">Синхронизация отделов</div>
+              <div class="principle-text">Убираю разрыв между продажами, производством, закупками и финансами — исключаю дефицит и перетарку складов.</div>
+            </div>
+            <div class="principle-item">
+              <div class="principle-num mono">04</div>
+              <div class="principle-title">Система вместо ручного тушения</div>
+              <div class="principle-text">Фиксирую процессы в регламентах и KPI команды, чтобы отдел стабильно держал результат без микроменеджмента.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== 3. КЛЮЧЕВЫЕ КОМПЕТЕНЦИИ ======================== -->
+    <section id="skills" class="reveal">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-eyebrow">Компетенции</div>
+          <h2 class="section-title">За какие зоны отвечаю в бизнесе</h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card">
+            <h3>Финансы и планирование</h3>
+            <ul class="skill-list">
+              <li>P&L (ОПУ) и юнит-экономика по SKU</li>
+              <li>Годовые, месячные и недельные планы продаж</li>
+              <li>План-факт по выручке, прибыли и рекламе</li>
+              <li>Контроль ACOS, ДРР и рентабельности промо</li>
+              <li>ABC- и XYZ-анализ товарной матрицы</li>
+            </ul>
+          </div>
+
+          <div class="skill-card">
+            <h3>Управление командой</h3>
+            <ul class="skill-list">
+              <li>Построение отделов с нуля (7–15 человек)</li>
+              <li>Найм, аудит и адаптация менеджеров</li>
+              <li>Разработка регламентов и оргструктуры</li>
+              <li>Система KPI и мотивации на результат</li>
+              <li>Утренние планерки и разбор гипотез</li>
+            </ul>
+          </div>
+
+          <div class="skill-card">
+            <h3>Продажи и маркетинг МП</h3>
+            <ul class="skill-list">
+              <li>Wildberries, Ozon, Яндекс Маркет, Lamoda</li>
+              <li>Матрицы от 50 до 1000+ SKU</li>
+              <li>Управление внутренней рекламой и воронкой</li>
+              <li>Запуск новинок и вывод неликвида в ТОП</li>
+              <li>Защита бренда и устранение подделок</li>
+            </ul>
+          </div>
+
+          <div class="skill-card">
+            <h3>Товар, логистика и ВЭД</h3>
+            <ul class="skill-list">
+              <li>Управление остатками и оборачиваемостью</li>
+              <li>Схемы FBO, FBS и DBS</li>
+              <li>Высвобождение замороженной оборотки</li>
+              <li>Синхронизация продаж с производством</li>
+              <li>Прямые переговоры с фабриками в Китае</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== 4. КЕЙСЫ И РЕЗУЛЬТАТЫ ======================== -->
+
+
     <!-- ======================== 5. ИНСТРУМЕНТЫ И АРТЕФАКТЫ ======================== -->
     <section id="tools" class="reveal">
       <div class="container">
         <div class="section-head">
-          <div class="section-eyebrow">04 / Инструменты и автоматизация</div>
+          <div class="section-eyebrow">Инструменты и автоматизация</div>
           <h2 class="section-title">Система управления без ручного хаоса</h2>
           <p class="section-desc">
             Сам проектирую и внедряю автоматический сбор данных, чтобы менеджеры занимались ростом продаж, а не переписыванием цифр из кабинетов в таблицы.
@@ -882,6 +904,7 @@
                 <li>Мгновенная подсветка отклонений по ДРР и просадок конверсии</li>
                 <li>Экономит до 1,5–2 часов работы каждого менеджера ежедневно</li>
               </ul>
+              <aside class="example"><h4>Как читаю утренний отчёт</h4><p>Сопоставляю заказы, выкупы и расходы на рекламу по артикулу. Если продажи растут, а прибыль снижается, проверяю цену, стоимость заказа и долю выкупа.</p></aside>
               <a href="[ВСТАВИТЬ ССЫЛКУ НА ДЕМО-ТАБЛИЦУ РНП]" target="_blank" rel="noopener" class="btn btn-secondary btn-sm" data-goal="click_demo_rnp">
                 Открыть демо-таблицу Google Sheets ↗
               </a>
@@ -907,6 +930,7 @@
                 <li>Контроль оборачиваемости и прогноз обнуления остатков (Out-of-Stock)</li>
                 <li>Собственник видит прогноз выполнения плана месяца в любой день</li>
               </ul>
+              <aside class="example"><h4>Перед участием в акции</h4><p>Считаю прибыль на единицу по цене акции с учётом комиссий, логистики и рекламы. Проверяю, какой объём продаж нужен для выполнения плана.</p></aside>
               <a href="[ВСТАВИТЬ ССЫЛКУ НА ДЕМО-ТАБЛИЦУ PNL]" target="_blank" rel="noopener" class="btn btn-secondary btn-sm" data-goal="click_demo_pnl">
                 Открыть обезличенный шаблон ↗
               </a>
@@ -934,7 +958,7 @@
             </div>
             <div class="tg-mock mono">
               <div class="tg-mock-head">
-                <span class="tg-mock-title">@mp_analytics_bot</span>
+                <span class="tg-mock-title">Пример сводки · условные данные</span>
                 <span>08:30</span>
               </div>
               <div>
@@ -960,6 +984,7 @@
                 <li>Выявление перегретых рекламных запросов и точек снижения ДРР</li>
                 <li>Оценка емкости ниш перед запуском новинок</li>
               </ul>
+              <aside class="example"><h4>При снижении заказов</h4><p>Проверяю воронку по этапам: показы, переходы, корзины, заказы. Это помогает выбрать, что изменить первым — ставку, карточку или предложение.</p></aside>
             </div>
             <div class="artifact-preview" data-lightbox="[ВСТАВИТЬ ССЫЛКУ НА СКРИНШОТ MPSTATS]">
               <div class="artifact-placeholder">
@@ -978,7 +1003,7 @@
     <section id="process" class="reveal">
       <div class="container">
         <div class="section-head">
-          <div class="section-eyebrow">05 / Мой рабочий процесс</div>
+          <div class="section-eyebrow">Мой рабочий процесс</div>
           <h2 class="section-title">Как я выстраиваю работу отдела с первого месяца</h2>
         </div>
 
@@ -1011,7 +1036,7 @@
     <section id="resume" class="reveal">
       <div class="container">
         <div class="section-head">
-          <div class="section-eyebrow">06 / Резюме и опыт</div>
+          <div class="section-eyebrow">Резюме и опыт</div>
           <h2 class="section-title">Хронология профессионального опыта</h2>
         </div>
 
@@ -1086,6 +1111,7 @@
             <a href="https://t.me/top_mp_rop" target="_blank" rel="noopener" class="btn btn-primary" data-goal="click_tg_footer">
               Написать в Telegram (@top_mp_rop)
             </a>
+            
             <a href="[ВСТАВИТЬ ССЫЛКУ НА MAX]" target="_blank" rel="noopener" class="btn btn-secondary" data-goal="click_max_footer">
               Написать в MAX
             </a>
@@ -1129,17 +1155,17 @@
     const themeToggle = document.getElementById('themeToggle');
     const themeIcon = document.getElementById('themeIcon');
 
-    const savedTheme = localStorage.getItem('site-theme');
-    if (savedTheme) {
-      htmlEl.setAttribute('data-theme', savedTheme);
-      themeIcon.textContent = savedTheme === 'dark' ? '☀️' : '🌙';
+    function updateThemeButton() {
+      const dark = htmlEl.dataset.theme === 'dark';
+      themeIcon.textContent = dark ? '☀️' : '🌙';
+      themeToggle.title = dark ? 'Включить светлую тему' : 'Включить тёмную тему';
+      themeToggle.setAttribute('aria-label', themeToggle.title);
     }
-
+    updateThemeButton();
     themeToggle.addEventListener('click', () => {
-      const next = htmlEl.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
-      htmlEl.setAttribute('data-theme', next);
-      localStorage.setItem('site-theme', next);
-      themeIcon.textContent = next === 'dark' ? '☀️' : '🌙';
+      htmlEl.dataset.theme = htmlEl.dataset.theme === 'dark' ? 'light' : 'dark';
+      updateThemeButton();
+      try { localStorage.setItem('site-theme', htmlEl.dataset.theme); } catch {}
     });
 
     // 3. Мобильное меню
@@ -1225,12 +1251,12 @@
           observer.unobserve(entry.target);
         }
       });
-    }, { threshold: 0.08 });
+    }, { threshold: 0 });
     reveals.forEach(el => observer.observe(el));
 
     // 9. Отправка целей в Яндекс.Метрику (когда подключите счетчик)
     // Замените 00000000 на реальный номер счетчика Яндекс.Метрики
-    const METRIKA_ID = 00000000;
+    const METRIKA_ID = 0;
     document.querySelectorAll('[data-goal]').forEach(el => {
       el.addEventListener('click', () => {
         if (typeof ym === 'function' && METRIKA_ID !== 0) {
